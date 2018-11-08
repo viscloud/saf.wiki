@@ -145,9 +145,9 @@ cp config.toml.example config.toml
 cvsdk/apps/simple --camera GST_TEST
 ```
 
-## Test with the detector app with a CVSDK model
+## Run the object detector app using a CVSDK model
 
-Note that once CVSDK installed, there are models available in the following path.
+Note that once CVSDK is installed, there are models available at the following path:
 
 ```sh
 /opt/intel/computer_vision_sdk/deployment_tools/intel_models
